@@ -1,0 +1,1701 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="كناري برو">
+<meta name="description" content="نظام ذكي لإدارة عصافير الكناري - تفقيس، تغذية، مهام، موسوعة">
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjogItiu2YrYsdmK2K8g2KjYp9mE2LAgLSDYqNin2YTYs9mE2KfZhNmK2KfYqiDYrtmK2LHZitivIiwgInNob3J0X25hbWUiOiAi2KjYp9mE2LAg2KjYp9mE2LMiLCAic3RhcnRfdXJsIjogIi4iLCAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwgImJhY2tncm91bmRfY29sb3IiOiAiIzBmMTcyYSIsICJ0aGVtZV9jb2xvciI6ICIjZjU5ZTBiIiwgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0LXByaW1hcnkiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9zdmcreG1sLCUzQ3N2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxOTIgMTkyJyUzRSUzQ3JlY3QgZmlsbD0nJTIzZjU5ZTBiJyB3aWR0aD0nMTkyJyBoZWlnaHQ9JzE5Micgcng9JzQ4Jy8lM0UlM0N0ZXh0IHg9Jzk2JyB5PScxMzAnIGZvbnQtc2l6ZT0nMTMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyUzRSVGMCU5RiU5NiVBNiUzQy90ZXh0JTNFJTNDL3N2ZyUzRSIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2Uvc3ZnK3htbCJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNjc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zycgdmlld0JveD0nMCAwIDUxMiA1MTInJTNlJTNjcmVjdCBmaWxsPSclMjNmNTllMGInIHdpZHRoPSc1MTInIGhlaWdodD0nNTEyJyByeD0nMTI4Jy8lM2UlM2N0ZXh0IHg9JzI1NicgeT0nMzUwJyBmb250LXNpemU9JzM0MCcgdGV4dC1hbmNob3I9J21pZGRsZSclM2UlRjAlOUYlOTYlQTYlM0MvdGV4dCUzRSUzQy9zdmclM2UiLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3N2Zyt4bWwifV19">
+<title>كناري برو - إدارة عصافير الكناري</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+*{font-family:'Cairo',sans-serif; -webkit-tap-highlight-color: transparent;}
+body{background:linear-gradient(135deg,#0f172a 0%,#1e293b 50%,#0f172a 100%);min-height:100vh; overscroll-behavior-y: contain;}
+.glass{background:rgba(255,255,255,0.07);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1);}
+.glass-card{background:rgba(255,255,255,0.05);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border:1px solid rgba(255,255,255,0.08);transition:all 0.3s ease;}
+.glass-card:hover{background:rgba(255,255,255,0.1);transform:translateY(-3px);}
+.nav-item{padding:12px 20px;border-radius:16px;cursor:pointer;transition:all 0.3s;display:flex;align-items:center;gap:12px;color:#94a3b8;}
+.nav-item:hover,.nav-item.active{background:linear-gradient(135deg,#f59e0b 0%,#d97706 100%);color:#fff;box-shadow:0 8px 25px rgba(245,158,11,0.3);}
+.btn-primary{background:linear-gradient(135deg,#f59e0b 0%,#d97706 100%);color:#fff;padding:10px 24px;border-radius:12px;border:none;cursor:pointer;transition:all 0.3s;font-weight:600;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(245,158,11,0.4);}
+.btn-primary:active{transform:scale(0.98);}
+.btn-danger{background:linear-gradient(135deg,#ef4444 0%,#dc2626 100%);color:#fff;padding:8px 16px;border-radius:10px;border:none;cursor:pointer;transition:all 0.3s;}
+.btn-danger:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(239,68,68,0.4);}
+.btn-success{background:linear-gradient(135deg,#10b981 0%,#059669 100%);color:#fff;padding:8px 16px;border-radius:10px;border:none;cursor:pointer;transition:all 0.3s;}
+.input-field{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:12px 16px;color:#fff;width:100%;outline:none;transition:all 0.3s; font-size:16px;}
+.input-field:focus{border-color:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,0.2);}
+.input-field::placeholder{color:#64748b;}
+.table-row{transition:all 0.2s;}
+.table-row:hover{background:rgba(255,255,255,0.05);}
+.egg-card{background:linear-gradient(135deg,#fef3c7 0%,#fde68a 100%);border-radius:16px;padding:16px;text-align:center;transition:all 0.3s;}
+.egg-card:hover{transform:scale(1.05);}
+.hatched{background:linear-gradient(135deg,#d1fae5 0%,#a7f3d0 100%) !important;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+.float-anim{animation:float 3s ease-in-out infinite;}
+@keyframes pulse-glow{0%,100%{box-shadow:0 0 5px rgba(245,158,11,0.3);}50%{box-shadow:0 0 20px rgba(245,158,11,0.6);}}
+.pulse-glow{animation:pulse-glow 2s ease-in-out infinite;}
+.scrollbar-hide::-webkit-scrollbar{display:none;}
+.scrollbar-hide{-ms-overflow-style:none;scrollbar-width:none;}
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.7);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);display:none;justify-content:center;align-items:center;z-index:1000;}
+.modal-overlay.active{display:flex;}
+.modal-content{background:linear-gradient(135deg,#1e293b 0%,#0f172a 100%);border:1px solid rgba(255,255,255,0.1);border-radius:24px;padding:32px;max-width:600px;width:90%;max-height:90vh;overflow-y:auto;}
+.badge{padding:4px 12px;border-radius:20px;font-size:12px;font-weight:600;}
+.badge-warning{background:rgba(245,158,11,0.2);color:#fbbf24;}
+.badge-success{background:rgba(16,185,129,0.2);color:#34d399;}
+.badge-info{background:rgba(59,130,246,0.2);color:#60a5fa;}
+.badge-danger{background:rgba(239,68,68,0.2);color:#f87171;}
+.knowledge-card{background:rgba(255,255,255,0.03);border-radius:16px;padding:20px;border:1px solid rgba(255,255,255,0.05);transition:all 0.3s;}
+.knowledge-card:hover{background:rgba(255,255,255,0.06);border-color:rgba(245,158,11,0.3);}
+.notification-toast{position:fixed;top:20px;left:50%;transform:translateX(-50%) translateY(-100px);background:linear-gradient(135deg,#f59e0b 0%,#d97706 100%);color:#fff;padding:16px 32px;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,0.3);transition:all 0.5s cubic-bezier(0.68,-0.55,0.265,1.55);z-index:2000;font-weight:600;}
+.notification-toast.show{transform:translateX(-50%) translateY(0);}
+.age-badge{background:linear-gradient(135deg,#8b5cf6 0%,#7c3aed 100%);color:#fff;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:600;}
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .modal-content{padding:20px; border-radius:20px 20px 0 0; max-height:85vh; width:100%; position:fixed; bottom:0;}
+  .modal-overlay{align-items:flex-end;}
+}
+/* Prevent text selection on UI elements */
+.nav-item, .btn-primary, .btn-danger, .glass-card { user-select: none; -webkit-user-select: none; }
+/* Smooth scrolling */
+html { scroll-behavior: smooth; }
+/* Safe area for notched phones */
+body { padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); }
+.pdf-btn{background:linear-gradient(135deg,#ef4444 0%,#dc2626 100%);color:#fff;padding:8px 16px;border-radius:10px;border:none;cursor:pointer;transition:all 0.3s;font-size:13px;}
+.pdf-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(239,68,68,0.4);}
+.pdf-btn i{margin-left:6px;}
+</style>
+</head>
+<body class="text-white">
+
+<!-- Toast Notification -->
+<div id="toast" class="notification-toast">
+<i class="fas fa-bell ml-2"></i><span id="toastMsg">تمت العملية بنجاح!</span>
+</div>
+
+<div class="flex h-screen overflow-hidden">
+
+<!-- Sidebar -->
+<aside class="w-72 glass flex flex-col p-6 hidden md:flex">
+<div class="flex items-center gap-3 mb-10">
+<div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center text-2xl">
+🐦
+</div>
+<div>
+<h1 class="text-xl font-bold text-yellow-400">كناري برو</h1>
+<p class="text-xs text-slate-400">إدارة عصافير الكناري</p>
+</div>
+</div>
+
+<nav class="flex-1 space-y-2">
+<div class="nav-item active" onclick="showSection('dashboard')">
+<i class="fas fa-home w-5"></i><span>الرئيسية</span>
+</div>
+<div class="nav-item" onclick="showSection('birds')">
+<i class="fas fa-dove w-5"></i><span>عصافيري</span>
+</div>
+<div class="nav-item" onclick="showSection('incubation')">
+<i class="fas fa-egg w-5"></i><span>التفقيس والبيض</span>
+</div>
+<div class="nav-item" onclick="showSection('feeding')">
+<i class="fas fa-utensils w-5"></i><span>التغذية والمشاريب</span>
+</div>
+<div class="nav-item" onclick="showSection('tasks')">
+<i class="fas fa-tasks w-5"></i><span>المهام اليومية</span>
+</div>
+<div class="nav-item" onclick="showSection('knowledge')">
+<i class="fas fa-book w-5"></i><span>موسوعة الكناري</span>
+</div>
+</nav>
+
+<div class="mt-auto pt-6 border-t border-white/10">
+<div class="glass-card rounded-2xl p-4">
+<p class="text-sm text-slate-400 mb-2">العصافير المسجلة</p>
+<p class="text-3xl font-bold text-yellow-400" id="totalBirds">0</p>
+</div>
+<div class="glass-card rounded-2xl p-4 mt-3">
+<p class="text-sm text-slate-400 mb-2">مهام اليوم</p>
+<p class="text-3xl font-bold text-red-400" id="todayTasks">0</p>
+</div>
+</div>
+</aside>
+
+<!-- Mobile Header -->
+<div class="md:hidden fixed top-0 left-0 right-0 glass z-50 p-4 flex items-center justify-between" style="padding-top:max(16px, env(safe-area-inset-top));">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-xl bg-gradient-to-br from-yellow-400 to-orange-500 flex items-center justify-center text-xl">🐦</div>
+<h1 class="font-bold text-yellow-400">كناري برو</h1>
+</div>
+<button onclick="toggleMobileMenu()" class="text-white text-xl"><i class="fas fa-bars"></i></button>
+</div>
+
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="md:hidden fixed inset-0 glass z-40 hidden flex-col p-6 pt-20">
+<div class="nav-item" onclick="showSection('dashboard');toggleMobileMenu()">
+<i class="fas fa-home w-5"></i><span>الرئيسية</span>
+</div>
+<div class="nav-item" onclick="showSection('birds');toggleMobileMenu()">
+<i class="fas fa-dove w-5"></i><span>عصافيري</span>
+</div>
+<div class="nav-item" onclick="showSection('incubation');toggleMobileMenu()">
+<i class="fas fa-egg w-5"></i><span>التفقيس والبيض</span>
+</div>
+<div class="nav-item" onclick="showSection('feeding');toggleMobileMenu()">
+<i class="fas fa-utensils w-5"></i><span>التغذية والمشاريب</span>
+</div>
+<div class="nav-item" onclick="showSection('tasks');toggleMobileMenu()">
+<i class="fas fa-tasks w-5"></i><span>المهام اليومية</span>
+</div>
+<div class="nav-item" onclick="showSection('knowledge');toggleMobileMenu()">
+<i class="fas fa-book w-5"></i><span>موسوعة الكناري</span>
+</div>
+</div>
+
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto p-4 md:p-8 pt-20 md:pt-8 scrollbar-hide">
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="space-y-6">
+<div class="text-center mb-8">
+<h2 class="text-3xl md:text-4xl font-bold mb-3 float-anim">مرحباً بك في كناري برو 🐦</h2>
+<p class="text-slate-400 text-lg">نظامك الذكي لإدارة عصافير الكناري</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-card rounded-2xl p-6">
+<div class="flex items-center justify-between mb-4">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-yellow-400/20 to-orange-500/20 flex items-center justify-center text-2xl text-yellow-400">
+<i class="fas fa-dove"></i>
+</div>
+<span class="badge badge-warning">مباشر</span>
+</div>
+<h3 class="text-2xl font-bold mb-1" id="dashBirds">0</h3>
+<p class="text-slate-400">عصفور مسجل</p>
+</div>
+<div class="glass-card rounded-2xl p-6">
+<div class="flex items-center justify-between mb-4">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-green-400/20 to-emerald-500/20 flex items-center justify-center text-2xl text-green-400">
+<i class="fas fa-egg"></i>
+</div>
+<span class="badge badge-success">نشط</span>
+</div>
+<h3 class="text-2xl font-bold mb-1" id="dashEggs">0</h3>
+<p class="text-slate-400">بيضة في الحضانة</p>
+</div>
+<div class="glass-card rounded-2xl p-6">
+<div class="flex items-center justify-between mb-4">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-red-400/20 to-rose-500/20 flex items-center justify-center text-2xl text-red-400">
+<i class="fas fa-bell"></i>
+</div>
+<span class="badge badge-danger">عاجل</span>
+</div>
+<h3 class="text-2xl font-bold mb-1" id="dashAlerts">0</h3>
+<p class="text-slate-400">تنبيه اليوم</p>
+</div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-calendar-day text-yellow-400"></i> مواعيد قريبة</h3>
+<div id="upcomingEvents" class="space-y-3">
+<p class="text-slate-400 text-center py-8">لا توجد مواعيد قريبة</p>
+</div>
+</div>
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-baby text-green-400"></i> أحدث الفقاسات</h3>
+<div id="recentHatches" class="space-y-3">
+<p class="text-slate-400 text-center py-8">لا توجد فقاسات حديثة</p>
+</div>
+</div>
+</div>
+
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-lightbulb text-yellow-400"></i> نصيحة اليوم</h3>
+<div class="bg-gradient-to-r from-yellow-400/10 to-orange-500/10 rounded-xl p-4 border border-yellow-400/20">
+<p class="text-lg leading-relaxed" id="dailyTip">تأكد من تغيير ماء الشرب يومياً ونظف المشربيات جيداً لمنع نمو البكتيريا والفطريات التي تضر بصحة عصافيرك.</p>
+</div>
+</div>
+</section>
+
+<!-- BIRDS MANAGEMENT -->
+<section id="birds" class="hidden space-y-6">
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="text-3xl font-bold">إدارة العصافير</h2>
+<p class="text-slate-400">سجل جميع عصافيرك وتابع أعمارها</p>
+</div>
+<div class="flex gap-3">
+<button class="pdf-btn" onclick="exportBirdsPDF()"><i class="fas fa-file-pdf"></i>Export PDF</button>
+<button class="btn-primary pulse-glow" onclick="openBirdModal()">
+<i class="fas fa-plus ml-2"></i>إضافة عصفور جديد
+</button>
+</div>
+
+<div class="glass rounded-2xl p-6 overflow-x-auto">
+<table class="w-full">
+<thead>
+<tr class="border-b border-white/10 text-slate-400 text-sm">
+<th class="text-right py-3 px-4">الاسم</th>
+<th class="text-right py-3 px-4">النوع</th>
+<th class="text-right py-3 px-4">تاريخ الميلاد/الشراء</th>
+<th class="text-right py-3 px-4">العمر</th>
+<th class="text-right py-3 px-4">الحالة</th>
+<th class="text-right py-3 px-4">ملاحظات</th>
+<th class="text-right py-3 px-4">الإجراءات</th>
+</tr>
+</thead>
+<tbody id="birdsTable"></tbody>
+</table>
+</div>
+
+<div class="glass rounded-2xl p-6 mt-6">
+<h3 class="text-xl font-bold mb-4">📊 إحصائيات العصافير</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="birdStats">
+<div class="text-center p-4 bg-white/5 rounded-xl">
+<p class="text-3xl font-bold text-yellow-400" id="statTotal">0</p>
+<p class="text-sm text-slate-400">الكل</p>
+</div>
+<div class="text-center p-4 bg-white/5 rounded-xl">
+<p class="text-3xl font-bold text-blue-400" id="statMales">0</p>
+<p class="text-sm text-slate-400">ذكور</p>
+</div>
+<div class="text-center p-4 bg-white/5 rounded-xl">
+<p class="text-3xl font-bold text-pink-400" id="statFemales">0</p>
+<p class="text-sm text-slate-400">إناث</p>
+</div>
+<div class="text-center p-4 bg-white/5 rounded-xl">
+<p class="text-3xl font-bold text-green-400" id="statChicks">0</p>
+<p class="text-sm text-slate-400">فراخ</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- INCUBATION -->
+<section id="incubation" class="hidden space-y-6">
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="text-3xl font-bold">التفقيس والبيض</h2>
+<p class="text-slate-400">احسب مواعيد التفقيس تلقائياً</p>
+</div>
+<div class="flex gap-3">
+<button class="pdf-btn" onclick="exportClutchesPDF()"><i class="fas fa-file-pdf"></i>Export PDF</button>
+<button class="btn-primary" onclick="openIncubationModal()">
+<i class="fas fa-plus ml-2"></i>إضافة بطن جديد
+</button>
+</div>
+
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4">🥚 البطون النشطة</h3>
+<div id="activeClutches" class="space-y-4"></div>
+</div>
+
+<div class="glass rounded-2xl p-6 mt-6">
+<h3 class="text-xl font-bold mb-4">📅 حاسبة التفقيس</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ أول بيضة</label>
+<input type="date" id="firstEggDate" class="input-field">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ آخر بيضة</label>
+<input type="date" id="lastEggDate" class="input-field">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">عدد البيض</label>
+<input type="number" id="eggCount" class="input-field" min="1" max="8" value="4">
+</div>
+</div>
+<button class="btn-primary w-full md:w-auto" onclick="calculateHatching()">
+<i class="fas fa-calculator ml-2"></i>احسب مواعيد التفقيس
+</button>
+<div id="hatchingResult" class="mt-6 hidden"></div>
+</div>
+</section>
+
+<!-- FEEDING -->
+<section id="feeding" class="hidden space-y-6">
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="text-3xl font-bold">التغذية والمشاريب</h2>
+<p class="text-slate-400">جداول التغذية والمكملات الغذائية</p>
+</div>
+<div class="flex gap-3">
+<button class="pdf-btn" onclick="exportFeedingPDF()"><i class="fas fa-file-pdf"></i>Export PDF</button>
+<button class="btn-primary" onclick="openFeedingModal()">
+<i class="fas fa-plus ml-2"></i>إضافة جدول تغذية
+</button>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-utensils text-yellow-400"></i> جداول التغذية</h3>
+<div id="feedingSchedules" class="space-y-3"></div>
+</div>
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-tint text-blue-400"></i> جداول المشاريب والأدوية</h3>
+<div id="drinkingSchedules" class="space-y-3"></div>
+</div>
+</div>
+
+<div class="glass rounded-2xl p-6 mt-6">
+<h3 class="text-xl font-bold mb-4">🍎 دليل التغذية الشامل</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="knowledge-card">
+<h4 class="font-bold text-yellow-400 mb-2">الغذاء الأساسي</h4>
+<p class="text-sm text-slate-300 leading-relaxed">بذور الكناري عالية الجودة (70%)، خضروات طازجة يومياً (15%)، بيض مسلوق مبشور (10%)، فواكه (5%). لا تعطِ خس، أفوكادو، رhubarb، شوكولاتة.</p>
+</div>
+<div class="knowledge-card">
+<h4 class="font-bold text-yellow-400 mb-2">غذاء الفراخ</h4>
+<p class="text-sm text-slate-300 leading-relaxed">غذاء الفراخ (Softfood) 3 مرات يومياً، بيض مسلوق مبشور + جزر، مغير كل ساعتين. عند عمر 22-24 يوم يبدأون بأكل البروكلي والغذاء اللين.</p>
+</div>
+<div class="knowledge-card">
+<h4 class="font-bold text-yellow-400 mb-2">المكملات الغذائية</h4>
+<p class="text-sm text-slate-300 leading-relaxed">فيتامين E للخصوبة، كالسيوم (Cuttlebone) دائماً متوفر، Probiotics للهضم، فيتامينات متعددة يومياً أثناء التربية.</p>
+</div>
+<div class="knowledge-card">
+<h4 class="font-bold text-yellow-400 mb-2">جدول المشاريب</h4>
+<p class="text-sm text-slate-300 leading-relaxed">ماء نظيف يومياً. فيتامينات في الماء 3-4 أسابيع قبل التزاوج. Sal Hepatica (ملين خفيف) قبل التفقيس بيوم. دواء بالمشربية يُعاد بعد 14 يوماً.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TASKS -->
+<section id="tasks" class="hidden space-y-6">
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+<div>
+<h2 class="text-3xl font-bold">المهام اليومية</h2>
+<p class="text-slate-400">تنبيهات ومهام لا تنساها</p>
+</div>
+<div class="flex gap-3">
+<button class="pdf-btn" onclick="exportTasksPDF()"><i class="fas fa-file-pdf"></i>Export PDF</button>
+<button class="btn-primary" onclick="openTaskModal()">
+<i class="fas fa-plus ml-2"></i>إضافة مهمة
+</button>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2">
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4">📋 مهام اليوم (<span id="todayDate"></span>)</h3>
+<div id="todayTasksList" class="space-y-3"></div>
+</div>
+</div>
+<div>
+<div class="glass rounded-2xl p-6">
+<h3 class="text-xl font-bold mb-4">📊 حالة المهام</h3>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-1"><span>مكتملة</span><span id="completedCount">0</span></div>
+<div class="h-2 bg-white/10 rounded-full overflow-hidden"><div id="completedBar" class="h-full bg-green-400 rounded-full transition-all" style="width:0%"></div></div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1"><span>معلقة</span><span id="pendingCount">0</span></div>
+<div class="h-2 bg-white/10 rounded-full overflow-hidden"><div id="pendingBar" class="h-full bg-yellow-400 rounded-full transition-all" style="width:0%"></div></div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1"><span>متأخرة</span><span id="overdueCount">0</span></div>
+<div class="h-2 bg-white/10 rounded-full overflow-hidden"><div id="overdueBar" class="h-full bg-red-400 rounded-full transition-all" style="width:0%"></div></div>
+</div>
+</div>
+</div>
+<div class="glass rounded-2xl p-6 mt-4">
+<h3 class="text-xl font-bold mb-4">🔔 تنبيهات مهمة</h3>
+<div class="space-y-3 text-sm">
+<div class="flex items-center gap-3 p-3 bg-red-500/10 rounded-xl border border-red-500/20">
+<i class="fas fa-exclamation-circle text-red-400"></i>
+<span>تغيير الماء يومياً إلزامي</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-yellow-500/10 rounded-xl border border-yellow-500/20">
+<i class="fas fa-egg text-yellow-400"></i>
+<span>نصف بيضة للفراخ كل يوم</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-blue-500/10 rounded-xl border border-blue-500/20">
+<i class="fas fa-bath text-blue-400"></i>
+<span>حمام العصافير 3 مرات أسبوعياً</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="glass rounded-2xl p-6 mt-6">
+<h3 class="text-xl font-bold mb-4">📅 جميع المهام</h3>
+<div id="allTasksList" class="space-y-3"></div>
+</div>
+</section>
+
+<!-- KNOWLEDGE -->
+<section id="knowledge" class="hidden space-y-6">
+<div class="text-center mb-8">
+<h2 class="text-3xl md:text-4xl font-bold mb-3">📚 موسوعة الكناري</h2>
+<p class="text-slate-400 text-lg">معلومات شاملة عن تربية عصافير الكناري</p>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-yellow-400/20 flex items-center justify-center text-2xl mb-4">🥚</div>
+<h3 class="text-xl font-bold mb-3">دورة التفقيس</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+تبيض الأنثى بيضة واحدة يومياً حتى تكتمل البطنة (3-5 بيضات). تبدأ الحضانة عادة بعد آخر بيضة. مدة التفقيس <strong>13-14 يوماً</strong> من بدء الحضانة. البيضة الأخيرة تكون أغمق لوناً (البيضة الزرقاء).
+</p>
+<div class="flex gap-2">
+<span class="badge badge-info">13 يوم تفقيس</span>
+<span class="badge badge-warning">3-5 بيضات</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-green-400/20 flex items-center justify-center text-2xl mb-4">🐣</div>
+<h3 class="text-xl font-bold mb-3">رعاية الفراخ</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+الفراخ تفقس عمياء وعارية. الأم تبتلع فضلاتها أول أسبوع. غذاء الفراخ (Softfood) 3 مرات يومياً. عند <strong>18-19 يوماً</strong> تبدأ بمغادرة العش. لا تفصل الفراخ قبل 21 يوماً.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-success">غذاء 3 مرات</span>
+<span class="badge badge-info">18-19 يوم</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-blue-400/20 flex items-center justify-center text-2xl mb-4">💡</div>
+<h3 class="text-xl font-bold mb-3">الإضاءة والتكييف</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+العصافير تحتاج <strong>14-15 ساعة</strong> ضوء يومياً للتكييف. زيادة الضوء تدريجياً 15-30 دقيقة أسبوعياً. درجة الحرارة المثالية <strong>18-21°C</strong>. استخدم مصابيح الفجر والغسق.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-info">14-15 ساعة</span>
+<span class="badge badge-warning">18-21°C</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-purple-400/20 flex items-center justify-center text-2xl mb-4">🍎</div>
+<h3 class="text-xl font-bold mb-3">التغذية الأمثل</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+70% بذور، 15% خضروات، 10% بيض مسلوق، 5% فواكه. فيتامين E للخصوبة. كالسيوم دائماً متوفر (Cuttlebone). لا تعطِ: خس، أفوكادو، شوكولاتة، كحول، بذور الفواكه.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-success">بذور + خضروات</span>
+<span class="badge badge-danger">لا أفوكادو</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-red-400/20 flex items-center justify-center text-2xl mb-4">💊</div>
+<h3 class="text-xl font-bold mb-3">المكملات والأدوية</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+Ferti-Vit و Calci-Lux يومياً 3-4 أسابيع قبل التزاوج. Sal Hepatica (ملين خفيف) قبل التفقيس بيوم. Probiotics للهضم. إذا وضعت دواء بالمشربية، كرره بعد <strong>14 يوماً</strong>.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-warning">قبل التزاوج</span>
+<span class="badge badge-info">كرر بعد 14 يوم</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-orange-400/20 flex items-center justify-center text-2xl mb-4">🏥</div>
+<h3 class="text-xl font-bold mb-3">الصحة والوقاية</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+غيّر الماء يومياً. نظف الأقفاص أسبوعياً. راقب البراز (يجب أن يكون أسود وأبيض). حمام 3 مرات أسبوعياً. رش خفيف يومي أثناء تغيير الريش. افحص البيض بالضوء يوم 7.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-success">ماء يومي</span>
+<span class="badge badge-info">فحص يوم 7</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-pink-400/20 flex items-center justify-center text-2xl mb-4">💍</div>
+<h3 class="text-xl font-bold mb-3">الت ring (البطاقة)</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+ضع الحلقة المعدنية يوم <strong>5-6</strong> بعد التفقيس. الحلقة يجب أن تدخل بجهد خفيف. إذا كانت فضفاضة ستسقط. إذا كانت ضيقة جداً تؤذي الرجل. استخدم حلقات بلاستيكية مقسمة (Split rings) للفراخ.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-warning">يوم 5-6</span>
+<span class="badge badge-info">بلاستيك مقسم</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-teal-400/20 flex items-center justify-center text-2xl mb-4">🎵</div>
+<h3 class="text-xl font-bold mb-3">الغناء والتغريد</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+الذكور فقط هي التي تغني. الغناء يبدأ عند <strong>6-8 أشهر</strong>. جودة الغناء تعتمد على السلالة والتغذية والصحة. الكناري المغرد (Song Canary) يُربى خصيصاً للغناء. الفراخ تتعلم الغناء من الأب.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-success">ذكور فقط</span>
+<span class="badge badge-info">6-8 أشهر</span>
+</div>
+</div>
+
+<div class="knowledge-card">
+<div class="w-12 h-12 rounded-xl bg-indigo-400/20 flex items-center justify-center text-2xl mb-4">🔄</div>
+<h3 class="text-xl font-bold mb-3">تغيير الريش (Moult)</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-4">
+يتغير الريش في الصيف (يوليو-أغسطس). يستمر <strong>6-8 أسابيع</strong>. قدم حمامات متكررة. أضف زيت عباد الشمس للبذور. رش يومي خفيف. لا تربي أثناء تغيير الريش.
+</p>
+<div class="flex gap-2">
+<span class="badge badge-warning">يوليو-أغسطس</span>
+<span class="badge badge-info">6-8 أسابيع</span>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+</div>
+
+<!-- Bird Modal -->
+<div id="birdModal" class="modal-overlay">
+<div class="modal-content">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-2xl font-bold" id="birdModalTitle">إضافة عصفور جديد</h3>
+<button onclick="closeBirdModal()" class="text-slate-400 hover:text-white text-xl"><i class="fas fa-times"></i></button>
+</div>
+<form id="birdForm" onsubmit="saveBird(event)">
+<input type="hidden" id="birdId">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+<div>
+<label class="block text-sm text-slate-400 mb-2">اسم العصفور *</label>
+<input type="text" id="birdName" class="input-field" required placeholder="مثال: ذهبي">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">النوع/السلالة</label>
+<input type="text" id="birdType" class="input-field" placeholder="مثال: كناري مغرد">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">الجنس</label>
+<select id="birdGender" class="input-field">
+<option value="male">ذكر ♂️</option>
+<option value="female">أنثى ♀️</option>
+<option value="unknown">غير معروف ❓</option>
+</select>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ الميلاد/الشراء *</label>
+<input type="date" id="birdBirthDate" class="input-field" required>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">رقم الحلقة (إن وجد)</label>
+<input type="text" id="birdRing" class="input-field" placeholder="مثال: 2024-001">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">الحالة</label>
+<select id="birdStatus" class="input-field">
+<option value="active">نشط ✅</option>
+<option value="breeding">في التربية 🥚</option>
+<option value="resting">راحة 😴</option>
+<option value="sick">مريض 🤒</option>
+<option value="sold">مباع 💰</option>
+</select>
+</div>
+</div>
+<div class="mb-4">
+<label class="block text-sm text-slate-400 mb-2">ملاحظات</label>
+<textarea id="birdNotes" class="input-field" rows="3" placeholder="أي ملاحظات إضافية..."></textarea>
+</div>
+<div class="flex gap-3">
+<button type="submit" class="btn-primary flex-1"><i class="fas fa-save ml-2"></i>حفظ</button>
+<button type="button" onclick="closeBirdModal()" class="btn-danger flex-1">إلغاء</button>
+</div>
+</form>
+</div>
+</div>
+
+<!-- Incubation Modal -->
+<div id="incubationModal" class="modal-overlay">
+<div class="modal-content">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-2xl font-bold">إضافة بطن جديد</h3>
+<button onclick="closeIncubationModal()" class="text-slate-400 hover:text-white text-xl"><i class="fas fa-times"></i></button>
+</div>
+<form id="incubationForm" onsubmit="saveClutch(event)">
+<input type="hidden" id="clutchId">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+<div>
+<label class="block text-sm text-slate-400 mb-2">اسم الأنثى *</label>
+<input type="text" id="clutchHen" class="input-field" required placeholder="اسم الأنثى">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">اسم الذكر</label>
+<input type="text" id="clutchCock" class="input-field" placeholder="اسم الذكر">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ أول بيضة *</label>
+<input type="date" id="clutchFirstEgg" class="input-field" required>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ آخر بيضة</label>
+<input type="date" id="clutchLastEgg" class="input-field">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">عدد البيض *</label>
+<input type="number" id="clutchCount" class="input-field" min="1" max="8" value="4" required>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ بدء الحضانة</label>
+<input type="date" id="clutchStartDate" class="input-field">
+<small class="text-slate-500">اتركه فارغاً ليحسب تلقائياً (يوم آخر بيضة)</small>
+</div>
+</div>
+<div class="mb-4">
+<label class="block text-sm text-slate-400 mb-2">ملاحظات</label>
+<textarea id="clutchNotes" class="input-field" rows="2" placeholder="ملاحظات..."></textarea>
+</div>
+<div class="flex gap-3">
+<button type="submit" class="btn-primary flex-1"><i class="fas fa-save ml-2"></i>حفظ البطن</button>
+<button type="button" onclick="closeIncubationModal()" class="btn-danger flex-1">إلغاء</button>
+</div>
+</form>
+</div>
+</div>
+
+<!-- Feeding Modal -->
+<div id="feedingModal" class="modal-overlay">
+<div class="modal-content">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-2xl font-bold">إضافة جدول تغذية/مشروب</h3>
+<button onclick="closeFeedingModal()" class="text-slate-400 hover:text-white text-xl"><i class="fas fa-times"></i></button>
+</div>
+<form id="feedingForm" onsubmit="saveFeeding(event)">
+<input type="hidden" id="feedingId">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+<div>
+<label class="block text-sm text-slate-400 mb-2">النوع *</label>
+<select id="feedingType" class="input-field">
+<option value="food">🍎 غذاء</option>
+<option value="drink">💧 مشروب/دواء</option>
+<option value="supplement">💊 مكمل غذائي</option>
+</select>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">الاسم *</label>
+<input type="text" id="feedingName" class="input-field" required placeholder="مثال: بيض مسلوق">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">التكرار *</label>
+<select id="feedingFrequency" class="input-field">
+<option value="daily">يومي</option>
+<option value="weekly">أسبوعي</option>
+<option value="biweekly">كل أسبوعين</option>
+<option value="monthly">شهري</option>
+<option value="once">مرة واحدة</option>
+</select>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">تاريخ البدء *</label>
+<input type="date" id="feedingStartDate" class="input-field" required>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">الكمية/التفاصيل</label>
+<input type="text" id="feedingAmount" class="input-field" placeholder="مثال: نصف بيضة للفراخ">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">العصافير المستهدفة</label>
+<input type="text" id="feedingTarget" class="input-field" placeholder="مثال: جميع الفراخ">
+</div>
+</div>
+<div class="mb-4">
+<label class="block text-sm text-slate-400 mb-2">ملاحظات</label>
+<textarea id="feedingNotes" class="input-field" rows="2" placeholder="ملاحظات..."></textarea>
+</div>
+<div class="flex gap-3">
+<button type="submit" class="btn-primary flex-1"><i class="fas fa-save ml-2"></i>حفظ</button>
+<button type="button" onclick="closeFeedingModal()" class="btn-danger flex-1">إلغاء</button>
+</div>
+</form>
+</div>
+</div>
+
+<!-- Task Modal -->
+<div id="taskModal" class="modal-overlay">
+<div class="modal-content">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-2xl font-bold">إضافة مهمة</h3>
+<button onclick="closeTaskModal()" class="text-slate-400 hover:text-white text-xl"><i class="fas fa-times"></i></button>
+</div>
+<form id="taskForm" onsubmit="saveTask(event)">
+<input type="hidden" id="taskId">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+<div class="md:col-span-2">
+<label class="block text-sm text-slate-400 mb-2">عنوان المهمة *</label>
+<input type="text" id="taskTitle" class="input-field" required placeholder="مثال: إعطاء الدواء">
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">التاريخ *</label>
+<input type="date" id="taskDate" class="input-field" required>
+</div>
+<div>
+<label class="block text-sm text-slate-400 mb-2">الأولوية</label>
+<select id="taskPriority" class="input-field">
+<option value="normal">عادية</option>
+<option value="high">عالية</option>
+<option value="urgent">عاجلة</option>
+</select>
+</div>
+<div class="md:col-span-2">
+<label class="block text-sm text-slate-400 mb-2">التكرار</label>
+<select id="taskRepeat" class="input-field">
+<option value="none">بدون تكرار</option>
+<option value="daily">يومي</option>
+<option value="weekly">أسبوعي</option>
+<option value="biweekly">كل أسبوعين</option>
+</select>
+</div>
+</div>
+<div class="mb-4">
+<label class="block text-sm text-slate-400 mb-2">ملاحظات</label>
+<textarea id="taskNotes" class="input-field" rows="2" placeholder="ملاحظات..."></textarea>
+</div>
+<div class="flex gap-3">
+<button type="submit" class="btn-primary flex-1"><i class="fas fa-save ml-2"></i>حفظ</button>
+<button type="button" onclick="closeTaskModal()" class="btn-danger flex-1">إلغاء</button>
+</div>
+</form>
+</div>
+</div>
+
+<script>
+// ================= SERVICE WORKER (PWA OFFLINE) =================
+const swCode = `
+self.addEventListener('install', e => {
+  e.waitUntil(
+    caches.open('canary-pro-v1').then(cache => {
+      return cache.addAll(['/']);
+    })
+  );
+  self.skipWaiting();
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(self.clients.claim());
+});
+self.addEventListener('fetch', e => {
+  e.respondWith(
+    caches.match(e.request).then(response => {
+      return response || fetch(e.request).catch(() => {
+        return new Response('Offline - Canary Pro', {status: 200, statusText: 'OK'});
+      });
+    })
+  );
+});
+`;
+
+if ('serviceWorker' in navigator) {
+  const blob = new Blob([swCode], {type: 'application/javascript'});
+  const swUrl = URL.createObjectURL(blob);
+  navigator.serviceWorker.register(swUrl).catch(() => {});
+}
+
+// ================= DATA STORAGE =================
+const STORAGE_KEYS = {
+  birds: 'canary_birds',
+  clutches: 'canary_clutches',
+  feedings: 'canary_feedings',
+  tasks: 'canary_tasks'
+};
+
+function getData(key) {
+  const data = localStorage.getItem(key);
+  return data ? JSON.parse(data) : [];
+}
+
+function setData(key, data) {
+  localStorage.setItem(key, JSON.stringify(data));
+}
+
+// ================= UTILITIES =================
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  document.getElementById('toastMsg').textContent = msg;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 3000);
+}
+
+function formatDate(dateStr) {
+  if (!dateStr) return '-';
+  const d = new Date(dateStr);
+  return d.toLocaleDateString('ar-SA', { year: 'numeric', month: 'long', day: 'numeric' });
+}
+
+function daysBetween(d1, d2) {
+  const a = new Date(d1); const b = new Date(d2);
+  const diff = b - a;
+  return Math.floor(diff / (1000 * 60 * 60 * 24));
+}
+
+function addDays(dateStr, days) {
+  const d = new Date(dateStr);
+  d.setDate(d.getDate() + days);
+  return d.toISOString().split('T')[0];
+}
+
+function calculateAge(birthDate) {
+  const birth = new Date(birthDate);
+  const now = new Date();
+  const diffTime = now - birth;
+  const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+  if (diffDays < 0) return 'غير صالح';
+  if (diffDays === 0) return 'يوم واحد';
+  if (diffDays < 30) return diffDays + ' يوم';
+
+  const months = Math.floor(diffDays / 30);
+  const remainingDays = diffDays % 30;
+
+  if (months < 12) {
+    if (remainingDays === 0) return months + ' شهر';
+    return months + ' شهر و ' + remainingDays + ' يوم';
+  }
+
+  const years = Math.floor(months / 12);
+  const remainingMonths = months % 12;
+  if (remainingMonths === 0) return years + ' سنة';
+  return years + ' سنة و ' + remainingMonths + ' شهر';
+}
+
+function getTodayStr() {
+  return new Date().toISOString().split('T')[0];
+}
+
+// ================= NAVIGATION =================
+function showSection(id) {
+  document.querySelectorAll('section').forEach(s => s.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  event?.currentTarget?.classList.add('active');
+
+  if (id === 'dashboard') updateDashboard();
+  if (id === 'birds') renderBirds();
+  if (id === 'incubation') renderClutches();
+  if (id === 'feeding') renderFeeding();
+  if (id === 'tasks') renderTasks();
+}
+
+function toggleMobileMenu() {
+  const menu = document.getElementById('mobileMenu');
+  menu.classList.toggle('hidden');
+  menu.classList.toggle('flex');
+}
+
+// ================= BIRDS =================
+function renderBirds() {
+  const birds = getData(STORAGE_KEYS.birds);
+  const tbody = document.getElementById('birdsTable');
+
+  if (birds.length === 0) {
+    tbody.innerHTML = `<tr><td colspan="7" class="text-center py-12 text-slate-400">
+      <i class="fas fa-dove text-4xl mb-3 block"></i>لا توجد عصافير مسجلة بعد<br><button onclick="openBirdModal()" class="btn-primary mt-4">أضف عصفورك الأول</button>
+    </td></tr>`;
+  } else {
+    tbody.innerHTML = birds.map(b => {
+      const genderIcon = b.gender === 'male' ? '♂️' : b.gender === 'female' ? '♀️' : '❓';
+      const statusColors = {
+        active: 'badge-success', breeding: 'badge-warning', resting: 'badge-info',
+        sick: 'badge-danger', sold: 'bg-slate-500/20 text-slate-400'
+      };
+      const statusLabels = { active: 'نشط', breeding: 'في التربية', resting: 'راحة', sick: 'مريض', sold: 'مباع' };
+
+      return `<tr class="table-row border-b border-white/5">
+        <td class="py-3 px-4 font-semibold">${b.name} ${genderIcon}</td>
+        <td class="py-3 px-4 text-slate-300">${b.type || '-'}</td>
+        <td class="py-3 px-4 text-slate-300">${formatDate(b.birthDate)}</td>
+        <td class="py-3 px-4"><span class="age-badge">${calculateAge(b.birthDate)}</span></td>
+        <td class="py-3 px-4"><span class="badge ${statusColors[b.status] || 'badge-info'}">${statusLabels[b.status] || b.status}</span></td>
+        <td class="py-3 px-4 text-slate-300 text-sm">${b.notes || '-'}</td>
+        <td class="py-3 px-4">
+          <button onclick="editBird('${b.id}')" class="text-yellow-400 hover:text-yellow-300 mx-1" title="تعديل"><i class="fas fa-edit"></i></button>
+          <button onclick="deleteBird('${b.id}')" class="text-red-400 hover:text-red-300 mx-1" title="حذف"><i class="fas fa-trash"></i></button>
+        </td>
+      </tr>`;
+    }).join('');
+  }
+
+  document.getElementById('statTotal').textContent = birds.length;
+  document.getElementById('statMales').textContent = birds.filter(b => b.gender === 'male').length;
+  document.getElementById('statFemales').textContent = birds.filter(b => b.gender === 'female').length;
+  document.getElementById('statChicks').textContent = birds.filter(b => {
+    const age = daysBetween(b.birthDate, getTodayStr());
+    return age >= 0 && age < 90;
+  }).length;
+  document.getElementById('totalBirds').textContent = birds.length;
+}
+
+function openBirdModal() {
+  document.getElementById('birdForm').reset();
+  document.getElementById('birdId').value = '';
+  document.getElementById('birdModalTitle').textContent = 'إضافة عصفور جديد';
+  document.getElementById('birdModal').classList.add('active');
+}
+
+function closeBirdModal() {
+  document.getElementById('birdModal').classList.remove('active');
+}
+
+function saveBird(e) {
+  e.preventDefault();
+  const birds = getData(STORAGE_KEYS.birds);
+  const id = document.getElementById('birdId').value || Date.now().toString();
+
+  const bird = {
+    id,
+    name: document.getElementById('birdName').value,
+    type: document.getElementById('birdType').value,
+    gender: document.getElementById('birdGender').value,
+    birthDate: document.getElementById('birdBirthDate').value,
+    ring: document.getElementById('birdRing').value,
+    status: document.getElementById('birdStatus').value,
+    notes: document.getElementById('birdNotes').value
+  };
+
+  const idx = birds.findIndex(b => b.id === id);
+  if (idx >= 0) birds[idx] = bird;
+  else birds.push(bird);
+
+  setData(STORAGE_KEYS.birds, birds);
+  closeBirdModal();
+  renderBirds();
+  updateDashboard();
+  showToast(idx >= 0 ? 'تم تعديل العصفور بنجاح!' : 'تم إضافة العصفور بنجاح!');
+}
+
+function editBird(id) {
+  const birds = getData(STORAGE_KEYS.birds);
+  const b = birds.find(x => x.id === id);
+  if (!b) return;
+
+  document.getElementById('birdId').value = b.id;
+  document.getElementById('birdName').value = b.name;
+  document.getElementById('birdType').value = b.type || '';
+  document.getElementById('birdGender').value = b.gender;
+  document.getElementById('birdBirthDate').value = b.birthDate;
+  document.getElementById('birdRing').value = b.ring || '';
+  document.getElementById('birdStatus').value = b.status;
+  document.getElementById('birdNotes').value = b.notes || '';
+  document.getElementById('birdModalTitle').textContent = 'تعديل العصفور';
+  document.getElementById('birdModal').classList.add('active');
+}
+
+function deleteBird(id) {
+  if (!confirm('هل أنت متأكد من حذف هذا العصفور؟')) return;
+  const birds = getData(STORAGE_KEYS.birds).filter(b => b.id !== id);
+  setData(STORAGE_KEYS.birds, birds);
+  renderBirds();
+  updateDashboard();
+  showToast('تم حذف العصفور');
+}
+
+// ================= INCUBATION =================
+function renderClutches() {
+  const clutches = getData(STORAGE_KEYS.clutches);
+  const container = document.getElementById('activeClutches');
+  const today = getTodayStr();
+
+  if (clutches.length === 0) {
+    container.innerHTML = `<div class="text-center py-12 text-slate-400">
+      <i class="fas fa-egg text-4xl mb-3 block"></i>لا توجد بطون مسجلة<br><button onclick="openIncubationModal()" class="btn-primary mt-4">أضف بطنك الأول</button>
+    </div>`;
+    return;
+  }
+
+  container.innerHTML = clutches.map(c => {
+    const startDate = c.startDate || c.lastEgg || c.firstEgg;
+    const hatchDate = addDays(startDate, 13);
+    const daysLeft = daysBetween(today, hatchDate);
+    const isHatched = daysLeft <= 0;
+    const progress = Math.min(100, Math.max(0, ((13 - daysLeft) / 13) * 100));
+
+    let statusBadge = '';
+    if (isHatched) statusBadge = '<span class="badge badge-success">✅ فقس!</span>';
+    else if (daysLeft <= 2) statusBadge = '<span class="badge badge-danger">🔥 قريب جداً</span>';
+    else if (daysLeft <= 5) statusBadge = '<span class="badge badge-warning">⏰ قريب</span>';
+    else statusBadge = '<span class="badge badge-info">🥚 في الحضانة</span>';
+
+    let eggsHtml = '';
+    for (let i = 0; i < parseInt(c.count || 4); i++) {
+      const eggDate = addDays(c.firstEgg, i);
+      const eggHatch = addDays(eggDate, 13);
+      const eggDaysLeft = daysBetween(today, eggHatch);
+      const eggProgress = Math.min(100, Math.max(0, ((13 - eggDaysLeft) / 13) * 100));
+
+      let eggClass = 'egg-card';
+      let eggIcon = '🥚';
+      if (eggDaysLeft <= 0) { eggClass += ' hatched'; eggIcon = '🐣'; }
+      else if (eggDaysLeft <= 2) eggClass += ' pulse-glow';
+
+      eggsHtml += `<div class="${eggClass}">
+        <div class="text-2xl mb-1">${eggIcon}</div>
+        <div class="text-xs font-bold text-slate-700">بيضة ${i+1}</div>
+        <div class="text-xs text-slate-600">${formatDate(eggHatch)}</div>
+        <div class="w-full bg-white/30 rounded-full h-1.5 mt-2"><div class="bg-amber-600 h-1.5 rounded-full" style="width:${eggProgress}%"></div></div>
+      </div>`;
+    }
+
+    return `<div class="glass rounded-2xl p-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+        <div>
+          <h4 class="text-xl font-bold">بطنة: ${c.hen} ${c.cock ? '× ' + c.cock : ''}</h4>
+          <p class="text-slate-400 text-sm mt-1">أول بيضة: ${formatDate(c.firstEgg)} | ${c.count} بيضات</p>
+        </div>
+        <div class="flex items-center gap-3">
+          ${statusBadge}
+          <button onclick="editClutch('${c.id}')" class="text-yellow-400 hover:text-yellow-300"><i class="fas fa-edit"></i></button>
+          <button onclick="deleteClutch('${c.id}')" class="text-red-400 hover:text-red-300"><i class="fas fa-trash"></i></button>
+        </div>
+      </div>
+      <div class="mb-4">
+        <div class="flex justify-between text-sm mb-1">
+          <span>التقدم نحو التفقيس</span>
+          <span>${Math.round(progress)}% (${isHatched ? 'فقس!' : daysLeft + ' يوم متبقي'})</span>
+        </div>
+        <div class="h-3 bg-white/10 rounded-full overflow-hidden">
+          <div class="h-full bg-gradient-to-r from-yellow-400 to-orange-500 rounded-full transition-all" style="width:${progress}%"></div>
+        </div>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3">
+        ${eggsHtml}
+      </div>
+      ${c.notes ? `<p class="text-sm text-slate-400 mt-3"><i class="fas fa-sticky-note ml-1"></i>${c.notes}</p>` : ''}
+    </div>`;
+  }).join('');
+}
+
+function openIncubationModal() {
+  document.getElementById('incubationForm').reset();
+  document.getElementById('clutchId').value = '';
+  document.getElementById('incubationModal').classList.add('active');
+}
+
+function closeIncubationModal() {
+  document.getElementById('incubationModal').classList.remove('active');
+}
+
+function saveClutch(e) {
+  e.preventDefault();
+  const clutches = getData(STORAGE_KEYS.clutches);
+  const id = document.getElementById('clutchId').value || Date.now().toString();
+
+  const clutch = {
+    id,
+    hen: document.getElementById('clutchHen').value,
+    cock: document.getElementById('clutchCock').value,
+    firstEgg: document.getElementById('clutchFirstEgg').value,
+    lastEgg: document.getElementById('clutchLastEgg').value,
+    count: document.getElementById('clutchCount').value,
+    startDate: document.getElementById('clutchStartDate').value || document.getElementById('clutchLastEgg').value,
+    notes: document.getElementById('clutchNotes').value
+  };
+
+  const idx = clutches.findIndex(c => c.id === id);
+  if (idx >= 0) clutches[idx] = clutch;
+  else clutches.push(clutch);
+
+  setData(STORAGE_KEYS.clutches, clutches);
+  closeIncubationModal();
+  renderClutches();
+  updateDashboard();
+  showToast('تم حفظ البطنة بنجاح!');
+}
+
+function editClutch(id) {
+  const clutches = getData(STORAGE_KEYS.clutches);
+  const c = clutches.find(x => x.id === id);
+  if (!c) return;
+
+  document.getElementById('clutchId').value = c.id;
+  document.getElementById('clutchHen').value = c.hen;
+  document.getElementById('clutchCock').value = c.cock || '';
+  document.getElementById('clutchFirstEgg').value = c.firstEgg;
+  document.getElementById('clutchLastEgg').value = c.lastEgg || '';
+  document.getElementById('clutchCount').value = c.count;
+  document.getElementById('clutchStartDate').value = c.startDate || '';
+  document.getElementById('clutchNotes').value = c.notes || '';
+  document.getElementById('incubationModal').classList.add('active');
+}
+
+function deleteClutch(id) {
+  if (!confirm('هل أنت متأكد؟')) return;
+  const clutches = getData(STORAGE_KEYS.clutches).filter(c => c.id !== id);
+  setData(STORAGE_KEYS.clutches, clutches);
+  renderClutches();
+  updateDashboard();
+  showToast('تم حذف البطنة');
+}
+
+function calculateHatching() {
+  const first = document.getElementById('firstEggDate').value;
+  const last = document.getElementById('lastEggDate').value;
+  const count = parseInt(document.getElementById('eggCount').value) || 4;
+
+  if (!first || !last) {
+    showToast('الرجاء إدخال تواريخ البيض');
+    return;
+  }
+
+  const resultDiv = document.getElementById('hatchingResult');
+  resultDiv.classList.remove('hidden');
+
+  let html = `<div class="glass rounded-2xl p-6 mt-4"><h4 class="text-xl font-bold mb-4">📅 جدول التفقيس المتوقع</h4><div class="space-y-3">`;
+
+  for (let i = 0; i < count; i++) {
+    const eggDate = addDays(first, i);
+    const hatchDate = addDays(eggDate, 13);
+    const today = getTodayStr();
+    const daysLeft = daysBetween(today, hatchDate);
+
+    html += `<div class="flex items-center justify-between p-4 bg-white/5 rounded-xl">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-yellow-400/20 flex items-center justify-center text-xl">🥚</div>
+        <div>
+          <p class="font-bold">بيضة ${i + 1}</p>
+          <p class="text-sm text-slate-400">تاريخ البيض: ${formatDate(eggDate)}</p>
+        </div>
+      </div>
+      <div class="text-left">
+        <p class="font-bold text-green-400">${formatDate(hatchDate)}</p>
+        <p class="text-sm text-slate-400">${daysLeft > 0 ? daysLeft + ' يوم متبقي' : daysLeft === 0 ? 'اليوم!' : 'ماضٍ'}</p>
+      </div>
+    </div>`;
+  }
+
+  html += `</div><div class="mt-4 p-4 bg-yellow-400/10 rounded-xl border border-yellow-400/20">
+    <p class="text-sm"><i class="fas fa-info-circle text-yellow-400 ml-2"></i>مدة التفقيس 13-14 يوماً من بدء الحضانة. البيضة الأخيرة عادةً أغمق لوناً (البيضة الزرقاء).</p>
+  </div></div>`;
+
+  resultDiv.innerHTML = html;
+}
+
+// ================= FEEDING =================
+function renderFeeding() {
+  const feedings = getData(STORAGE_KEYS.feedings);
+  const foodDiv = document.getElementById('feedingSchedules');
+  const drinkDiv = document.getElementById('drinkingSchedules');
+
+  const foodItems = feedings.filter(f => f.type === 'food' || f.type === 'supplement');
+  const drinkItems = feedings.filter(f => f.type === 'drink');
+
+  const renderItem = (f) => {
+    const today = getTodayStr();
+    const nextDate = getNextDate(f.startDate, f.frequency);
+    const daysUntil = daysBetween(today, nextDate);
+
+    let status = '';
+    if (daysUntil === 0) status = '<span class="badge badge-danger">اليوم!</span>';
+    else if (daysUntil <= 2) status = '<span class="badge badge-warning">قريب</span>';
+    else status = '<span class="badge badge-info">بعد ' + daysUntil + ' يوم</span>';
+
+    return `<div class="glass-card rounded-xl p-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl ${f.type === 'drink' ? 'bg-blue-400/20 text-blue-400' : f.type === 'supplement' ? 'bg-purple-400/20 text-purple-400' : 'bg-yellow-400/20 text-yellow-400'} flex items-center justify-center text-lg">
+          <i class="fas ${f.type === 'drink' ? 'fa-tint' : f.type === 'supplement' ? 'fa-pills' : 'fa-utensils'}"></i>
+        </div>
+        <div>
+          <p class="font-bold">${f.name}</p>
+          <p class="text-sm text-slate-400">${f.amount || ''} | ${f.target || 'جميع العصافير'}</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        ${status}
+        <button onclick="editFeeding('${f.id}')" class="text-yellow-400 hover:text-yellow-300"><i class="fas fa-edit"></i></button>
+        <button onclick="deleteFeeding('${f.id}')" class="text-red-400 hover:text-red-300"><i class="fas fa-trash"></i></button>
+      </div>
+    </div>`;
+  };
+
+  foodDiv.innerHTML = foodItems.length ? foodItems.map(renderItem).join('') : '<p class="text-slate-400 text-center py-8">لا توجد جداول تغذية</p>';
+  drinkDiv.innerHTML = drinkItems.length ? drinkItems.map(renderItem).join('') : '<p class="text-slate-400 text-center py-8">لا توجد جداول مشاريب</p>';
+}
+
+function getNextDate(startDate, frequency) {
+  const today = new Date(getTodayStr());
+  const start = new Date(startDate);
+  const diffDays = Math.floor((today - start) / (1000 * 60 * 60 * 24));
+
+  let interval = 1;
+  if (frequency === 'weekly') interval = 7;
+  else if (frequency === 'biweekly') interval = 14;
+  else if (frequency === 'monthly') interval = 30;
+  else if (frequency === 'once') return startDate;
+
+  if (diffDays < 0) return startDate;
+  const cycles = Math.floor(diffDays / interval) + 1;
+  const next = new Date(start);
+  next.setDate(start.getDate() + (cycles * interval));
+  return next.toISOString().split('T')[0];
+}
+
+function openFeedingModal() {
+  document.getElementById('feedingForm').reset();
+  document.getElementById('feedingId').value = '';
+  document.getElementById('feedingModal').classList.add('active');
+}
+
+function closeFeedingModal() {
+  document.getElementById('feedingModal').classList.remove('active');
+}
+
+function saveFeeding(e) {
+  e.preventDefault();
+  const feedings = getData(STORAGE_KEYS.feedings);
+  const id = document.getElementById('feedingId').value || Date.now().toString();
+
+  const feeding = {
+    id,
+    type: document.getElementById('feedingType').value,
+    name: document.getElementById('feedingName').value,
+    frequency: document.getElementById('feedingFrequency').value,
+    startDate: document.getElementById('feedingStartDate').value,
+    amount: document.getElementById('feedingAmount').value,
+    target: document.getElementById('feedingTarget').value,
+    notes: document.getElementById('feedingNotes').value
+  };
+
+  const idx = feedings.findIndex(f => f.id === id);
+  if (idx >= 0) feedings[idx] = feeding;
+  else feedings.push(feeding);
+
+  setData(STORAGE_KEYS.feedings, feedings);
+  closeFeedingModal();
+  renderFeeding();
+  updateDashboard();
+  showToast('تم حفظ جدول التغذية!');
+}
+
+function editFeeding(id) {
+  const feedings = getData(STORAGE_KEYS.feedings);
+  const f = feedings.find(x => x.id === id);
+  if (!f) return;
+
+  document.getElementById('feedingId').value = f.id;
+  document.getElementById('feedingType').value = f.type;
+  document.getElementById('feedingName').value = f.name;
+  document.getElementById('feedingFrequency').value = f.frequency;
+  document.getElementById('feedingStartDate').value = f.startDate;
+  document.getElementById('feedingAmount').value = f.amount || '';
+  document.getElementById('feedingTarget').value = f.target || '';
+  document.getElementById('feedingNotes').value = f.notes || '';
+  document.getElementById('feedingModal').classList.add('active');
+}
+
+function deleteFeeding(id) {
+  if (!confirm('هل أنت متأكد؟')) return;
+  const feedings = getData(STORAGE_KEYS.feedings).filter(f => f.id !== id);
+  setData(STORAGE_KEYS.feedings, feedings);
+  renderFeeding();
+  showToast('تم الحذف');
+}
+
+// ================= TASKS =================
+function renderTasks() {
+  const tasks = getData(STORAGE_KEYS.tasks);
+  const today = getTodayStr();
+
+  document.getElementById('todayDate').textContent = formatDate(today);
+
+  const todayTasks = tasks.filter(t => t.date === today && !t.completed);
+  const allTasks = tasks.sort((a, b) => new Date(a.date) - new Date(b.date));
+
+  const completed = tasks.filter(t => t.completed).length;
+  const pending = tasks.filter(t => !t.completed && t.date >= today).length;
+  const overdue = tasks.filter(t => !t.completed && t.date < today).length;
+  const total = tasks.length || 1;
+
+  document.getElementById('completedCount').textContent = completed;
+  document.getElementById('pendingCount').textContent = pending;
+  document.getElementById('overdueCount').textContent = overdue;
+  document.getElementById('completedBar').style.width = (completed / total * 100) + '%';
+  document.getElementById('pendingBar').style.width = (pending / total * 100) + '%';
+  document.getElementById('overdueBar').style.width = (overdue / total * 100) + '%';
+  document.getElementById('todayTasks').textContent = todayTasks.length;
+
+  const renderTask = (t, showDate = false) => {
+    const isOverdue = !t.completed && t.date < today;
+    const isToday = t.date === today;
+
+    let borderClass = '';
+    if (t.completed) borderClass = 'border-l-4 border-green-400 opacity-60';
+    else if (isOverdue) borderClass = 'border-l-4 border-red-400';
+    else if (isToday) borderClass = 'border-l-4 border-yellow-400';
+    else borderClass = 'border-l-4 border-blue-400';
+
+    let priorityBadge = '';
+    if (t.priority === 'urgent') priorityBadge = '<span class="badge badge-danger">عاجل</span>';
+    else if (t.priority === 'high') priorityBadge = '<span class="badge badge-warning">عالي</span>';
+
+    return `<div class="glass-card rounded-xl p-4 ${borderClass} flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <input type="checkbox" ${t.completed ? 'checked' : ''} onchange="toggleTask('${t.id}')" class="w-5 h-5 rounded accent-yellow-400 cursor-pointer">
+        <div>
+          <p class="font-bold ${t.completed ? 'line-through text-slate-500' : ''}">${t.title}</p>
+          <p class="text-sm text-slate-400">${showDate ? formatDate(t.date) + ' | ' : ''}${t.notes || ''} ${priorityBadge}</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="editTask('${t.id}')" class="text-yellow-400 hover:text-yellow-300"><i class="fas fa-edit"></i></button>
+        <button onclick="deleteTask('${t.id}')" class="text-red-400 hover:text-red-300"><i class="fas fa-trash"></i></button>
+      </div>
+    </div>`;
+  };
+
+  document.getElementById('todayTasksList').innerHTML = todayTasks.length ? todayTasks.map(t => renderTask(t)).join('') : 
+    '<div class="text-center py-8 text-slate-400"><i class="fas fa-check-circle text-4xl mb-2 block text-green-400"></i>لا توجد مهام لهذا اليوم! 🎉</div>';
+
+  document.getElementById('allTasksList').innerHTML = allTasks.length ? allTasks.map(t => renderTask(t, true)).join('') : 
+    '<p class="text-slate-400 text-center py-8">لا توجد مهام مسجلة</p>';
+}
+
+function openTaskModal() {
+  document.getElementById('taskForm').reset();
+  document.getElementById('taskId').value = '';
+  document.getElementById('taskDate').value = getTodayStr();
+  document.getElementById('taskModal').classList.add('active');
+}
+
+function closeTaskModal() {
+  document.getElementById('taskModal').classList.remove('active');
+}
+
+function saveTask(e) {
+  e.preventDefault();
+  const tasks = getData(STORAGE_KEYS.tasks);
+  const id = document.getElementById('taskId').value || Date.now().toString();
+
+  const task = {
+    id,
+    title: document.getElementById('taskTitle').value,
+    date: document.getElementById('taskDate').value,
+    priority: document.getElementById('taskPriority').value,
+    repeat: document.getElementById('taskRepeat').value,
+    notes: document.getElementById('taskNotes').value,
+    completed: false
+  };
+
+  const idx = tasks.findIndex(t => t.id === id);
+  if (idx >= 0) {
+    task.completed = tasks[idx].completed;
+    tasks[idx] = task;
+  } else {
+    tasks.push(task);
+  }
+
+  setData(STORAGE_KEYS.tasks, tasks);
+  closeTaskModal();
+  renderTasks();
+  updateDashboard();
+  showToast('تم حفظ المهمة!');
+}
+
+function toggleTask(id) {
+  const tasks = getData(STORAGE_KEYS.tasks);
+  const t = tasks.find(x => x.id === id);
+  if (t) {
+    t.completed = !t.completed;
+    setData(STORAGE_KEYS.tasks, tasks);
+    renderTasks();
+    updateDashboard();
+    if (t.completed) showToast('✅ مهمة مكتملة!');
+  }
+}
+
+function editTask(id) {
+  const tasks = getData(STORAGE_KEYS.tasks);
+  const t = tasks.find(x => x.id === id);
+  if (!t) return;
+
+  document.getElementById('taskId').value = t.id;
+  document.getElementById('taskTitle').value = t.title;
+  document.getElementById('taskDate').value = t.date;
+  document.getElementById('taskPriority').value = t.priority || 'normal';
+  document.getElementById('taskRepeat').value = t.repeat || 'none';
+  document.getElementById('taskNotes').value = t.notes || '';
+  document.getElementById('taskModal').classList.add('active');
+}
+
+function deleteTask(id) {
+  if (!confirm('هل أنت متأكد؟')) return;
+  const tasks = getData(STORAGE_KEYS.tasks).filter(t => t.id !== id);
+  setData(STORAGE_KEYS.tasks, tasks);
+  renderTasks();
+  updateDashboard();
+  showToast('تم حذف المهمة');
+}
+
+// ================= DASHBOARD =================
+function updateDashboard() {
+  const birds = getData(STORAGE_KEYS.birds);
+  const clutches = getData(STORAGE_KEYS.clutches);
+  const tasks = getData(STORAGE_KEYS.tasks);
+  const today = getTodayStr();
+
+  document.getElementById('dashBirds').textContent = birds.length;
+  document.getElementById('dashEggs').textContent = clutches.reduce((sum, c) => sum + parseInt(c.count || 0), 0);
+  document.getElementById('dashAlerts').textContent = tasks.filter(t => !t.completed && (t.date === today || t.date < today)).length;
+  document.getElementById('totalBirds').textContent = birds.length;
+  document.getElementById('todayTasks').textContent = tasks.filter(t => !t.completed && t.date === today).length;
+
+  const events = [];
+  clutches.forEach(c => {
+    const start = c.startDate || c.lastEgg || c.firstEgg;
+    const hatch = addDays(start, 13);
+    const daysLeft = daysBetween(today, hatch);
+    if (daysLeft >= 0 && daysLeft <= 7) {
+      events.push({ date: hatch, text: `تفقيس بطنة ${c.hen} (${daysLeft === 0 ? 'اليوم!' : daysLeft + ' أيام'})`, type: 'hatch' });
+    }
+  });
+
+  const feedings = getData(STORAGE_KEYS.feedings);
+  feedings.forEach(f => {
+    const next = getNextDate(f.startDate, f.frequency);
+    const daysLeft = daysBetween(today, next);
+    if (daysLeft >= 0 && daysLeft <= 3) {
+      events.push({ date: next, text: `${f.name} ${f.type === 'drink' ? 'في المشربية' : ''} (${daysLeft === 0 ? 'اليوم!' : daysLeft + ' أيام'})`, type: 'feed' });
+    }
+  });
+
+  events.sort((a, b) => new Date(a.date) - new Date(b.date));
+
+  const eventsDiv = document.getElementById('upcomingEvents');
+  if (events.length === 0) {
+    eventsDiv.innerHTML = '<p class="text-slate-400 text-center py-4">لا توجد مواعيد قريبة</p>';
+  } else {
+    eventsDiv.innerHTML = events.slice(0, 5).map(e => `
+      <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl">
+        <div class="w-10 h-10 rounded-full ${e.type === 'hatch' ? 'bg-green-400/20 text-green-400' : 'bg-yellow-400/20 text-yellow-400'} flex items-center justify-center">
+          <i class="fas ${e.type === 'hatch' ? 'fa-egg' : 'fa-bell'}"></i>
+        </div>
+        <div>
+          <p class="font-semibold text-sm">${e.text}</p>
+          <p class="text-xs text-slate-400">${formatDate(e.date)}</p>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  const recentHatches = [];
+  clutches.forEach(c => {
+    const start = c.startDate || c.lastEgg || c.firstEgg;
+    const hatch = addDays(start, 13);
+    const daysSince = daysBetween(hatch, today);
+    if (daysSince >= 0 && daysSince <= 30) {
+      recentHatches.push({ date: hatch, text: `فقس بطنة ${c.hen} - ${c.count} فراخ`, daysSince });
+    }
+  });
+
+  const hatchesDiv = document.getElementById('recentHatches');
+  if (recentHatches.length === 0) {
+    hatchesDiv.innerHTML = '<p class="text-slate-400 text-center py-4">لا توجد فقاسات حديثة</p>';
+  } else {
+    hatchesDiv.innerHTML = recentHatches.map(h => `
+      <div class="flex items-center gap-3 p-3 bg-white/5 rounded-xl">
+        <div class="w-10 h-10 rounded-full bg-green-400/20 text-green-400 flex items-center justify-center text-xl">🐣</div>
+        <div>
+          <p class="font-semibold text-sm">${h.text}</p>
+          <p class="text-xs text-slate-400">${formatDate(h.date)} | عمر الفراخ: ${h.daysSince} يوم</p>
+        </div>
+      </div>
+    `).join('');
+  }
+}
+
+// ================= DEMO DATA =================
+function loadDemoData() {
+  if (getData(STORAGE_KEYS.birds).length > 0) return;
+
+  const today = getTodayStr();
+
+  setData(STORAGE_KEYS.birds, [
+    { id: '1', name: 'ذهبي', type: 'كناري مغرد', gender: 'male', birthDate: addDays(today, -180), ring: '2024-001', status: 'active', notes: 'غناء جميل' },
+    { id: '2', name: 'لولو', type: 'كناري أحمر', gender: 'female', birthDate: addDays(today, -200), ring: '2024-002', status: 'breeding', notes: 'في بطنة حالياً' },
+    { id: '3', name: 'فرخ 1', type: 'كناري', gender: 'unknown', birthDate: addDays(today, -20), ring: '', status: 'active', notes: 'فرخ من بطنة لولو' },
+    { id: '4', name: 'فرخ 2', type: 'كناري', gender: 'unknown', birthDate: addDays(today, -20), ring: '', status: 'active', notes: 'فرخ من بطنة لولو' }
+  ]);
+
+  setData(STORAGE_KEYS.clutches, [
+    { id: '1', hen: 'لولو', cock: 'ذهبي', firstEgg: addDays(today, -10), lastEgg: addDays(today, -6), count: '4', startDate: addDays(today, -6), notes: 'أول بطنة هذا الموسم' }
+  ]);
+
+  setData(STORAGE_KEYS.feedings, [
+    { id: '1', type: 'food', name: 'بيض مسلوق للفراخ', frequency: 'daily', startDate: today, amount: 'نصف بيضة', target: 'فراخ لولو', notes: 'تغير كل ساعتين' },
+    { id: '2', type: 'drink', name: 'فيتامينات في الماء', frequency: 'daily', startDate: today, amount: '5 نقط', target: 'جميع العصافير', notes: 'تغيير يومي' },
+    { id: '3', type: 'supplement', name: 'كالسيوم Cuttlebone', frequency: 'daily', startDate: today, amount: 'دائماً متوفر', target: 'جميع العصافير', notes: '' }
+  ]);
+
+  setData(STORAGE_KEYS.tasks, [
+    { id: '1', title: 'تغيير ماء جميع العصافير', date: today, priority: 'high', repeat: 'daily', notes: 'نظف المشربيات جيداً', completed: false },
+    { id: '2', title: 'إعطاء بيض مسلوق للفراخ', date: today, priority: 'normal', repeat: 'daily', notes: 'نصف بيضة', completed: false },
+    { id: '3', title: 'فحص البيض بالضوء', date: addDays(today, 1), priority: 'normal', repeat: 'none', notes: 'اليوم 7 من الحضانة', completed: false }
+  ]);
+
+  updateDashboard();
+  showToast('✨ تم تحميل بيانات تجريبية! يمكنك تعديلها أو حذفها');
+}
+
+// ================= INIT =================
+document.addEventListener('DOMContentLoaded', () => {
+  updateDashboard();
+  loadDemoData();
+
+  const tips = [
+    'تأكد من تغيير ماء الشرب يومياً ونظف المشربيات جيداً لمنع نمو البكتيريا.',
+    'الفراخ تحتاج غذاء لين (Softfood) 3 مرات يومياً - لا تنسَ تغييره كل ساعتين!',
+    'ضع حماماً للعصافير صباح يوم التفقيس - الرطوبة تساعد على خروج الفراخ من البيض.',
+    'فيتامين E ضروري للذكور قبل التزاوج - يحسن جودة الحيوانات المنوية.',
+    'لا تفصل الفراخ عن الأم قبل 21 يوماً - هذا يؤدي لموتها جوعاً.',
+    'راقب وزن الفراخ يومياً - الفراخ التي لا تزداد وزناً تحتاج طبيباً فوراً.',
+    'درجة الحرارة المثالية 18-21°C - الحرارة المنخفضة تسبب مشاكل في البيض.',
+    'أضف بذور البروكلي والخضروات الورقية يومياً للتغذية المتكاملة.'
+  ];
+  document.getElementById('dailyTip').textContent = tips[Math.floor(Math.random() * tips.length)];
+});
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+<script>
+// ================= PDF EXPORT FUNCTIONS =================
+const { jsPDF } = window.jspdf;
+
+function exportBirdsPDF() {
+  const birds = getData(STORAGE_KEYS.birds);
+  if (birds.length === 0) { showToast('لا توجد عصافير للتصدير!'); return; }
+
+  const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
+  doc.setFillColor(245, 158, 11); doc.rect(0, 0, 297, 25, 'F');
+  doc.setTextColor(255, 255, 255); doc.setFontSize(18);
+  doc.text('Canary Pro - Birds Report', 148.5, 17, {align: 'center'});
+  doc.setTextColor(100, 100, 100); doc.setFontSize(10);
+  doc.text('Date: ' + getTodayStr(), 280, 32, {align: 'right'});
+
+  const headers = [['Name', 'Type', 'Gender', 'Birth Date', 'Age', 'Status', 'Ring', 'Notes']];
+  const data = birds.map(b => [
+    b.name, b.type || '-', b.gender, b.birthDate, calculateAge(b.birthDate), b.status, b.ring || '-', b.notes || '-'
+  ]);
+
+  doc.autoTable({ head: headers, body: data, startY: 40, theme: 'grid',
+    headStyles: { fillColor: [245, 158, 11], textColor: [255, 255, 255], fontSize: 11, halign: 'center' },
+    bodyStyles: { fontSize: 10, halign: 'center' },
+    alternateRowStyles: { fillColor: [255, 250, 240] }
+  });
+
+  doc.save(`birds_${getTodayStr()}.pdf`);
+  showToast('✅ Birds exported to PDF!');
+}
+
+function exportClutchesPDF() {
+  const clutches = getData(STORAGE_KEYS.clutches);
+  if (clutches.length === 0) { showToast('No clutches to export!'); return; }
+
+  const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
+  doc.setFillColor(245, 158, 11); doc.rect(0, 0, 297, 25, 'F');
+  doc.setTextColor(255, 255, 255); doc.setFontSize(18);
+  doc.text('Canary Pro - Incubation Report', 148.5, 17, {align: 'center'});
+  doc.setTextColor(100, 100, 100); doc.setFontSize(10);
+  doc.text('Date: ' + getTodayStr(), 280, 32, {align: 'right'});
+
+  const today = getTodayStr();
+  const headers = [['Hen', 'Cock', 'First Egg', 'Last Egg', 'Count', 'Start', 'Hatch Date', 'Days Left', 'Notes']];
+  const data = clutches.map(c => {
+    const startDate = c.startDate || c.lastEgg || c.firstEgg;
+    const hatchDate = addDays(startDate, 13);
+    const daysLeft = daysBetween(today, hatchDate);
+    return [c.hen, c.cock || '-', c.firstEgg, c.lastEgg || '-', c.count, startDate, hatchDate, daysLeft > 0 ? daysLeft + ' days' : daysLeft === 0 ? 'Today!' : 'Past', c.notes || '-'];
+  });
+
+  doc.autoTable({ head: headers, body: data, startY: 40, theme: 'grid',
+    headStyles: { fillColor: [245, 158, 11], textColor: [255, 255, 255], fontSize: 11, halign: 'center' },
+    bodyStyles: { fontSize: 10, halign: 'center' },
+    alternateRowStyles: { fillColor: [255, 250, 240] }
+  });
+
+  doc.save(`clutches_${getTodayStr()}.pdf`);
+  showToast('✅ Clutches exported to PDF!');
+}
+
+function exportFeedingPDF() {
+  const feedings = getData(STORAGE_KEYS.feedings);
+  if (feedings.length === 0) { showToast('No feeding schedules to export!'); return; }
+
+  const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
+  doc.setFillColor(59, 130, 246); doc.rect(0, 0, 297, 25, 'F');
+  doc.setTextColor(255, 255, 255); doc.setFontSize(18);
+  doc.text('Canary Pro - Feeding Report', 148.5, 17, {align: 'center'});
+  doc.setTextColor(100, 100, 100); doc.setFontSize(10);
+  doc.text('Date: ' + getTodayStr(), 280, 32, {align: 'right'});
+
+  const headers = [['Type', 'Name', 'Frequency', 'Start Date', 'Amount', 'Target', 'Next Date', 'Notes']];
+  const data = feedings.map(f => {
+    const nextDate = getNextDate(f.startDate, f.frequency);
+    return [f.type, f.name, f.frequency, f.startDate, f.amount || '-', f.target || 'All', nextDate, f.notes || '-'];
+  });
+
+  doc.autoTable({ head: headers, body: data, startY: 40, theme: 'grid',
+    headStyles: { fillColor: [59, 130, 246], textColor: [255, 255, 255], fontSize: 11, halign: 'center' },
+    bodyStyles: { fontSize: 10, halign: 'center' },
+    alternateRowStyles: { fillColor: [240, 248, 255] }
+  });
+
+  doc.save(`feeding_${getTodayStr()}.pdf`);
+  showToast('✅ Feeding exported to PDF!');
+}
+
+function exportTasksPDF() {
+  const tasks = getData(STORAGE_KEYS.tasks);
+  if (tasks.length === 0) { showToast('No tasks to export!'); return; }
+
+  const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
+  doc.setFillColor(16, 185, 129); doc.rect(0, 0, 297, 25, 'F');
+  doc.setTextColor(255, 255, 255); doc.setFontSize(18);
+  doc.text('Canary Pro - Tasks Report', 148.5, 17, {align: 'center'});
+  doc.setTextColor(100, 100, 100); doc.setFontSize(10);
+  doc.text('Date: ' + getTodayStr(), 280, 32, {align: 'right'});
+
+  const headers = [['Title', 'Date', 'Priority', 'Repeat', 'Status', 'Notes']];
+  const data = tasks.map(t => [t.title, t.date, t.priority, t.repeat || 'None', t.completed ? 'Done' : 'Pending', t.notes || '-']);
+
+  doc.autoTable({ head: headers, body: data, startY: 40, theme: 'grid',
+    headStyles: { fillColor: [16, 185, 129], textColor: [255, 255, 255], fontSize: 11, halign: 'center' },
+    bodyStyles: { fontSize: 10, halign: 'center' },
+    alternateRowStyles: { fillColor: [240, 255, 250] }
+  });
+
+  doc.save(`tasks_${getTodayStr()}.pdf`);
+  showToast('✅ Tasks exported to PDF!');
+}
+
+// ================= NOTIFICATIONS =================
+function requestNotificationPermission() {
+  if ('Notification' in window && Notification.permission === 'default') {
+    Notification.requestPermission().then(permission => {
+      if (permission === 'granted') {
+        showToast('Notifications enabled!');
+        scheduleDailyNotifications();
+      }
+    });
+  }
+}
+
+function scheduleDailyNotifications() {
+  if (!('Notification' in window) || Notification.permission !== 'granted') return;
+  setInterval(() => {
+    const tasks = getData(STORAGE_KEYS.tasks);
+    const today = getTodayStr();
+    const pending = tasks.filter(t => t.date === today && !t.completed);
+    if (pending.length > 0) {
+      new Notification('🐦 Canary Pro - Daily Tasks', {
+        body: `You have ${pending.length} tasks today: ${pending.slice(0, 3).map(t => t.title).join(', ')}`,
+        icon: 'data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%23f59e0b' width='192' height='192' rx='48'/%3E%3Ctext x='96' y='130' font-size='130' text-anchor='middle'%3E🐦%3C/text%3E%3C/svg%3E'
+      });
+    }
+  }, 60000);
+}
+
+// Auto-request notifications on first visit
+setTimeout(requestNotificationPermission, 3000);
+</script>
+</body>
+</html>
